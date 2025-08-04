@@ -1,0 +1,4 @@
+# Зависимости проекта
+requests>=2.25.1
+python-dotenv>=0.15.0
+pytest>=6.2.5

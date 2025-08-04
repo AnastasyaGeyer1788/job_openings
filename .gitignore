@@ -1,0 +1,17 @@
+# Файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Логи и данные
+logs/
+data/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Временные файлы
+*.tmp
+*.swp
